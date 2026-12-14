@@ -1,0 +1,9 @@
+services:
+  ddddocr-slide:
+    # 推送成功后改成你的 GHCR 地址，例如：
+    # image: ghcr.io/314196216/ddddocr-slide:latest
+    image: ghcr.io/CHANGE_ME/ddddocr-slide:latest
+    container_name: ddddocr-slide
+    ports:
+      - "7778:7778"
+    restart: unless-stopped
